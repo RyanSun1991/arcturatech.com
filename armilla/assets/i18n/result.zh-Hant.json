@@ -178,6 +178,17 @@
     "sun": "太陽",
     "venus": "金星"
    },
+   "hdCenter": {
+    "ajna": "邏輯中心",
+    "g": "G 中心",
+    "head": "頭腦中心",
+    "heart": "意志力中心",
+    "root": "根部中心",
+    "sacral": "薦骨中心",
+    "solarPlexus": "情緒中心",
+    "spleen": "直覺中心",
+    "throat": "喉嚨中心"
+   },
    "pillar": {
     "day": "日柱",
     "hour": "時柱",
@@ -1244,7 +1255,8 @@
    "tiaohou": "調候",
    "tongguan": "通關",
    "bingyao": "病藥",
-   "zhuanwang": "專旺"
+   "zhuanwang": "專旺",
+   "geju": "格局"
   },
   "baziSpecial": {
    "taiYuan": "胎元",
@@ -1318,6 +1330,7 @@
    "deShi": "得勢",
    "notDe": "不{what}",
    "usefulValue": "喜{favorable} · 忌{unfavorable}",
+   "usefulValueFavorableOnly": "喜{favorable} · 未見明顯忌神",
    "methodValue": "{method}法",
    "patternRevealed": "本氣透出",
    "patternNotRevealed": "本氣未透",
@@ -1344,9 +1357,11 @@
    "interactionTransforms": "化{element}",
    "readingDayMaster": "日主為{stem}{element}，{strength}。",
    "readingPattern": "格局屬{pattern}，以{method}取用：喜{favorable}，忌{unfavorable}。",
+   "readingPatternFavorableOnly": "格局為{pattern}，依{method}取用：喜{favorable}，此命盤未見需要特別避開的五行。",
    "readingLuck": "現行{dayun}大運（{tenGod}），流年逢{liunian}（{tenGodYear}）。",
    "readingUsefulLow": "不過這張盤的喜忌各方法看法不一，上面這句只是「{method}」單一取法的結論，懂八字的人對這類命盤也常有不同判斷，可到「資料」一欄的「喜用」項目查看各方法各自怎麼說。",
-   "strengthContested": "強弱相持 · 略{lean}"
+   "strengthContested": "強弱相持 · 略{lean}",
+   "readingContested": "不過這張盤不只一種讀法：上面那句是第一種，按「{method}」來看，喜忌卻落在另一邊。懂八字的人對這類盤本來就常有不同判斷，各種讀法都並列在「數據」一欄的「喜用」一行裡。"
   },
   "sign": {
    "Aries": "白羊",
@@ -1798,7 +1813,8 @@
    "exaltationLordInKendra": "該星入旺星座主星居命宮或月亮的角宮",
    "bothLordsInKendras": "落陷與入旺星座主星皆居角宮",
    "aspectedByDispositor": "得落陷星座主星投射相位",
-   "exaltedGrahaInKendra": "在該落陷星座入旺的行星居角宮"
+   "exaltedGrahaInKendra": "在該落陷星座入旺的行星居角宮",
+   "memberEnemySign": "構成此瑜伽的一顆行星落入敵星星座"
   },
   "functionalNature": {
    "yogaKaraka": "成格吉星",

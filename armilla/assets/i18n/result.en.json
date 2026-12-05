@@ -178,6 +178,17 @@
     "sun": "Sun",
     "venus": "Venus"
    },
+   "hdCenter": {
+    "ajna": "Ajna",
+    "g": "G center",
+    "head": "Head",
+    "heart": "Heart (Ego)",
+    "root": "Root",
+    "sacral": "Sacral",
+    "solarPlexus": "Solar Plexus",
+    "spleen": "Spleen",
+    "throat": "Throat"
+   },
    "pillar": {
     "day": "day pillar",
     "hour": "hour pillar",
@@ -1244,7 +1255,8 @@
    "tiaohou": "climate balance",
    "tongguan": "bridging",
    "bingyao": "remedy",
-   "zhuanwang": "dominant element"
+   "zhuanwang": "dominant element",
+   "geju": "structure"
   },
   "baziSpecial": {
    "taiYuan": "Conception pillar",
@@ -1318,6 +1330,7 @@
    "deShi": "supported",
    "notDe": "not {what}",
    "usefulValue": "favours {favorable} · unfavourable {unfavorable}",
+   "usefulValueFavorableOnly": "favours {favorable} · nothing clearly unfavourable",
    "methodValue": "{method} method",
    "patternRevealed": "main qi revealed",
    "patternNotRevealed": "main qi not revealed",
@@ -1344,9 +1357,11 @@
    "interactionTransforms": "transforms to {element}",
    "readingDayMaster": "Day Master {stem} {element}, {strength}.",
    "readingPattern": "Structure: {pattern}. By the {method} principle, {favorable} is favourable and {unfavorable} unfavourable.",
+   "readingPatternFavorableOnly": "Structure: {pattern}. By the {method} principle, the chart favours {favorable}, and no element stands out as one to avoid.",
    "readingLuck": "Currently in the {dayun} luck pillar ({tenGod}), with {liunian} ({tenGodYear}) as the annual pillar.",
    "readingUsefulLow": "Different Bazi methods disagree on this chart, however—the line above reflects only the {method} approach, and experienced readers often view charts like this differently. Check the Favourable row in the Data section to see what each method concludes.",
-   "strengthContested": "Contested · leans {lean}"
+   "strengthContested": "Contested · leans {lean}",
+   "readingContested": "This chart reads more than one way, though. The sentence above is the first reading; by the {method} principle, the elements fall on the other side. Practitioners often differ on charts like this, and every reading is listed side by side on the Favourable row in the Data section."
   },
   "sign": {
    "Aries": "Aries",
@@ -1798,7 +1813,8 @@
    "exaltationLordInKendra": "lord of its exaltation sign in an angle from ascendant or Moon",
    "bothLordsInKendras": "lords of both its debilitation and exaltation signs in angles",
    "aspectedByDispositor": "aspected by the lord of its debilitation sign",
-   "exaltedGrahaInKendra": "planet exalted in that debilitation sign in an angle"
+   "exaltedGrahaInKendra": "planet exalted in that debilitation sign in an angle",
+   "memberEnemySign": "one of the yoga's planets in a hostile planet's sign"
   },
   "functionalNature": {
    "yogaKaraka": "yoga-kāraka",

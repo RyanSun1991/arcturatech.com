@@ -178,6 +178,17 @@
     "sun": "Soleil",
     "venus": "Vénus"
    },
+   "hdCenter": {
+    "ajna": "Ajna",
+    "g": "Centre G",
+    "head": "Tête",
+    "heart": "Cœur (ego)",
+    "root": "Racine",
+    "sacral": "Sacral",
+    "solarPlexus": "Plexus solaire",
+    "spleen": "Rate",
+    "throat": "Gorge"
+   },
    "pillar": {
     "day": "pilier du jour",
     "hour": "pilier de l’heure",
@@ -1244,7 +1255,8 @@
    "tiaohou": "équilibre climatique",
    "tongguan": "médiation",
    "bingyao": "remède",
-   "zhuanwang": "élément dominant"
+   "zhuanwang": "élément dominant",
+   "geju": "structure"
   },
   "baziSpecial": {
    "taiYuan": "Pilier de conception",
@@ -1318,6 +1330,7 @@
    "deShi": "soutenu",
    "notDe": "pas {what}",
    "usefulValue": "favorable : {favorable} · défavorable : {unfavorable}",
+   "usefulValueFavorableOnly": "favorise {favorable} · rien de nettement défavorable",
    "methodValue": "méthode {method}",
    "patternRevealed": "qi principal révélé",
    "patternNotRevealed": "qi principal non révélé",
@@ -1344,9 +1357,11 @@
    "interactionTransforms": "se transforme en {element}",
    "readingDayMaster": "Maître du Jour {stem} {element}, {strength}.",
    "readingPattern": "Structure : {pattern}. Selon le principe {method} : favorable {favorable}, défavorable {unfavorable}.",
+   "readingPatternFavorableOnly": "Structure : {pattern}. Selon le principe « {method} », le thème favorise {favorable}, et aucun élément ne ressort comme étant à éviter.",
    "readingLuck": "Actuellement dans le pilier de chance {dayun} ({tenGod}), avec {liunian} ({tenGodYear}) comme pilier annuel.",
    "readingUsefulLow": "Toutefois, les différentes méthodes BaZi divergent sur ce thème : la ligne ci-dessus ne reflète que l'approche « {method} », et les praticiens expérimentés interprètent souvent ce type de carte différemment. Consultez la ligne « Favorables » dans la section Données pour voir la conclusion de chaque méthode.",
-   "strengthContested": "Partagé · tendance {lean}"
+   "strengthContested": "Partagé · tendance {lean}",
+   "readingContested": "Ce thème se prête pourtant à plus d'une lecture. La phrase ci-dessus en donne une première ; selon le principe « {method} », les éléments favorables et défavorables s'inversent. Les praticiens divergent souvent sur ce genre de thème, et toutes les lectures figurent côte à côte sur la ligne « Favorable » de la section « Données »."
   },
   "sign": {
    "Aries": "Bélier",
@@ -1798,7 +1813,8 @@
    "exaltationLordInKendra": "le maître de son signe d'exaltation dans un angle depuis l'ascendant ou la Lune",
    "bothLordsInKendras": "les maîtres de ses signes de chute et d'exaltation dans des angles",
    "aspectedByDispositor": "reçoit l'aspect du maître de son signe de chute",
-   "exaltedGrahaInKendra": "la planète exaltée dans ce signe de chute dans un angle"
+   "exaltedGrahaInKendra": "la planète exaltée dans ce signe de chute dans un angle",
+   "memberEnemySign": "l'une des planètes du yoga se trouve dans le signe d'une planète ennemie"
   },
   "functionalNature": {
    "yogaKaraka": "yoga-kāraka",

@@ -178,6 +178,17 @@
     "sun": "太阳",
     "venus": "金星"
    },
+   "hdCenter": {
+    "ajna": "逻辑中心",
+    "g": "G 中心",
+    "head": "头脑中心",
+    "heart": "意志力中心",
+    "root": "根部中心",
+    "sacral": "荐骨中心",
+    "solarPlexus": "情绪中心",
+    "spleen": "直觉中心",
+    "throat": "喉咙中心"
+   },
    "pillar": {
     "day": "日柱",
     "hour": "时柱",
@@ -1244,7 +1255,8 @@
    "tiaohou": "调候",
    "tongguan": "通关",
    "bingyao": "病药",
-   "zhuanwang": "专旺"
+   "zhuanwang": "专旺",
+   "geju": "格局"
   },
   "baziSpecial": {
    "taiYuan": "胎元",
@@ -1318,6 +1330,7 @@
    "deShi": "得势",
    "notDe": "不{what}",
    "usefulValue": "喜{favorable} · 忌{unfavorable}",
+   "usefulValueFavorableOnly": "喜{favorable} · 无明显忌神",
    "methodValue": "{method}法",
    "patternRevealed": "本气透出",
    "patternNotRevealed": "本气未透",
@@ -1344,9 +1357,11 @@
    "interactionTransforms": "化{element}",
    "readingDayMaster": "日主为{stem}{element}，{strength}。",
    "readingPattern": "格局属{pattern}，以{method}取用：喜{favorable}，忌{unfavorable}。",
+   "readingPatternFavorableOnly": "格局属{pattern}，以{method}取用：喜{favorable}，盘中没有明确需要避开的五行。",
    "readingLuck": "现行{dayun}大运（{tenGod}），流年逢{liunian}（{tenGodYear}）。",
    "readingUsefulLow": "不过这张盘的喜忌各方法看法不一，上面这句只是「{method}」这一取法的结论，懂八字的人对这类盘也常有不同判断，可到「数据」一栏的「喜用」一行查看各方法各自怎么说。",
-   "strengthContested": "强弱相持 · 略{lean}"
+   "strengthContested": "强弱相持 · 略{lean}",
+   "readingContested": "不过这张盘不止一种读法：上面那句是第一种，按「{method}」来看，喜忌却落在另一边。懂八字的人对这类盘本来就常有不同判断，各种读法都并列在「数据」一栏的「喜用」一行里。"
   },
   "sign": {
    "Aries": "白羊",
@@ -1798,7 +1813,8 @@
    "exaltationLordInKendra": "该星入旺星座主星居命宫或月亮的角宫",
    "bothLordsInKendras": "落陷与入旺星座主星皆居角宫",
    "aspectedByDispositor": "得落陷星座主星投射相位",
-   "exaltedGrahaInKendra": "在该落陷星座入旺的行星居角宫"
+   "exaltedGrahaInKendra": "在该落陷星座入旺的行星居角宫",
+   "memberEnemySign": "构成此瑜伽的一颗行星落入敌星星座"
   },
   "functionalNature": {
    "yogaKaraka": "成格吉星",

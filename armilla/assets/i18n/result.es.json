@@ -178,6 +178,17 @@
     "sun": "Sol",
     "venus": "Venus"
    },
+   "hdCenter": {
+    "ajna": "Ajna",
+    "g": "Centro G",
+    "head": "Cabeza",
+    "heart": "Corazón (ego)",
+    "root": "Raíz",
+    "sacral": "Sacral",
+    "solarPlexus": "Plexo solar",
+    "spleen": "Bazo",
+    "throat": "Garganta"
+   },
    "pillar": {
     "day": "pilar del día",
     "hour": "pilar de la hora",
@@ -1244,7 +1255,8 @@
    "tiaohou": "equilibrio climático",
    "tongguan": "mediación",
    "bingyao": "remedio",
-   "zhuanwang": "elemento dominante"
+   "zhuanwang": "elemento dominante",
+   "geju": "patrón"
   },
   "baziSpecial": {
    "taiYuan": "Pilar de concepción",
@@ -1318,6 +1330,7 @@
    "deShi": "respaldado",
    "notDe": "no {what}",
    "usefulValue": "favorable: {favorable} · desfavorable: {unfavorable}",
+   "usefulValueFavorableOnly": "favorece {favorable} · nada claramente desfavorable",
    "methodValue": "método {method}",
    "patternRevealed": "qi principal revelado",
    "patternNotRevealed": "qi principal no revelado",
@@ -1344,9 +1357,11 @@
    "interactionTransforms": "se transforma en {element}",
    "readingDayMaster": "Maestro del Día {stem} {element}, {strength}.",
    "readingPattern": "Estructura: {pattern}. Según el criterio {method}, {favorable} es favorable y {unfavorable} desfavorable.",
+   "readingPatternFavorableOnly": "Patrón: {pattern}. Según el principio de {method}, la carta favorece {favorable}, y ningún elemento destaca como uno que convenga evitar.",
    "readingLuck": "Actualmente en el pilar de suerte {dayun} ({tenGod}), con {liunian} ({tenGodYear}) como pilar anual.",
    "readingUsefulLow": "Sin embargo, los distintos métodos de BaZi discrepan sobre esta carta: la línea anterior refleja solo el enfoque «{method}», y los lectores experimentados suelen interpretar cartas así de forma diferente. Consulta la fila «Favorables» en la sección Datos para ver qué concluye cada método.",
-   "strengthContested": "En disputa · tiende a {lean}"
+   "strengthContested": "En disputa · tiende a {lean}",
+   "readingContested": "Aun así, esta carta admite más de una lectura. La frase de arriba es la primera; según el principio de {method}, los elementos caen del otro lado. Quienes practican el BaZi suelen discrepar ante cartas como esta, y todas las lecturas aparecen una junto a otra en la fila «Favorable» de la sección «Datos»."
   },
   "sign": {
    "Aries": "Aries",
@@ -1798,7 +1813,8 @@
    "exaltationLordInKendra": "el regente de su signo de exaltación en casa angular desde el ascendente o la Luna",
    "bothLordsInKendras": "los regentes de sus signos de debilidad y exaltación en casas angulares",
    "aspectedByDispositor": "aspectado por el regente de su signo de debilidad",
-   "exaltedGrahaInKendra": "el planeta que se exalta en ese signo de debilidad en casa angular"
+   "exaltedGrahaInKendra": "el planeta que se exalta en ese signo de debilidad en casa angular",
+   "memberEnemySign": "uno de los planetas del yoga está en el signo de un planeta enemigo"
   },
   "functionalNature": {
    "yogaKaraka": "yoga-karaka",

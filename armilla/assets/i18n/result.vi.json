@@ -178,6 +178,17 @@
     "sun": "Mặt Trời",
     "venus": "Sao Kim"
    },
+   "hdCenter": {
+    "ajna": "Trung tâm Ajna",
+    "g": "Trung tâm G",
+    "head": "Trung tâm Đầu",
+    "heart": "Trung tâm Tim (Ý chí)",
+    "root": "Trung tâm Gốc",
+    "sacral": "Trung tâm Xương cùng",
+    "solarPlexus": "Trung tâm Cảm xúc",
+    "spleen": "Trung tâm Lá lách",
+    "throat": "Trung tâm Cổ họng"
+   },
    "pillar": {
     "day": "trụ ngày",
     "hour": "trụ giờ",
@@ -1244,7 +1255,8 @@
    "tiaohou": "điều hậu",
    "tongguan": "thông quan",
    "bingyao": "bệnh dược",
-   "zhuanwang": "chuyên vượng"
+   "zhuanwang": "chuyên vượng",
+   "geju": "Cách cục"
   },
   "baziSpecial": {
    "taiYuan": "Thai Nguyên",
@@ -1318,6 +1330,7 @@
    "deShi": "đắc thế",
    "notDe": "không {what}",
    "usefulValue": "Hỷ {favorable} · Kỵ {unfavorable}",
+   "usefulValueFavorableOnly": "Hỷ {favorable} · không có kỵ thần rõ ràng",
    "methodValue": "Phương pháp {method}",
    "patternRevealed": "Bản khí thấu xuất",
    "patternNotRevealed": "Bản khí chưa thấu",
@@ -1344,9 +1357,11 @@
    "interactionTransforms": "hóa {element}",
    "readingDayMaster": "Nhật chủ là {stem} {element}, {strength}.",
    "readingPattern": "Cách cục thuộc {pattern}, theo phép {method}: hỷ {favorable}, kỵ {unfavorable}.",
+   "readingPatternFavorableOnly": "Cách cục: {pattern}. Chọn dụng thần theo phép {method}, lá số này hợp với {favorable}, và không có hành nào nổi lên như điều cần tránh.",
    "readingLuck": "Hiện đang ở Đại Vận {dayun} ({tenGod}), Lưu Niên gặp {liunian} ({tenGodYear}).",
    "readingUsefulLow": "Tuy nhiên, các trường phái Bát Tự có quan điểm khác nhau về Hỷ Kỵ đối với lá số này — câu trên chỉ là kết luận theo cách tiếp cận “{method}”, và người am hiểu Bát Tự thường có góc nhìn khác với những lá số như vậy. Bạn có thể xem từng phương pháp luận giải thế nào tại dòng “Hỷ Dụng” trong mục “Dữ liệu”.",
-   "strengthContested": "Cường nhược giằng co · hơi thiên về {lean}"
+   "strengthContested": "Cường nhược giằng co · hơi thiên về {lean}",
+   "readingContested": "Tuy vậy, lá số này không chỉ có một cách đọc. Câu phía trên là cách đọc thứ nhất; còn xét theo phép «{method}», hỷ và kỵ lại rơi về phía ngược lại. Với những lá số như thế này, người am hiểu Bát Tự vốn thường có nhận định khác nhau, nên mọi cách đọc đều được đặt cạnh nhau ở dòng «Hỷ dụng» trong mục «Dữ liệu»."
   },
   "sign": {
    "Aries": "Bạch Dương",
@@ -1798,7 +1813,8 @@
    "exaltationLordInKendra": "chủ tinh của cung vượng vị ở nhà góc tính từ Cung Mọc hoặc Mặt Trăng",
    "bothLordsInKendras": "chủ tinh của cả cung lạc hãm lẫn cung vượng vị đều ở nhà góc",
    "aspectedByDispositor": "được chủ tinh của cung lạc hãm chiếu góc tới",
-   "exaltedGrahaInKendra": "hành tinh vượng vị tại cung lạc hãm đó nằm ở nhà góc"
+   "exaltedGrahaInKendra": "hành tinh vượng vị tại cung lạc hãm đó nằm ở nhà góc",
+   "memberEnemySign": "một hành tinh tạo nên yoga này rơi vào cung địch"
   },
   "functionalNature": {
    "yogaKaraka": "cát tinh thành cách",

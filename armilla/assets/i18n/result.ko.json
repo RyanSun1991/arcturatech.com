@@ -178,6 +178,17 @@
     "sun": "태양",
     "venus": "금성"
    },
+   "hdCenter": {
+    "ajna": "아즈나 센터",
+    "g": "G 센터",
+    "head": "머리 센터",
+    "heart": "하트(에고) 센터",
+    "root": "뿌리 센터",
+    "sacral": "천골 센터",
+    "solarPlexus": "태양신경총 센터",
+    "spleen": "비장 센터",
+    "throat": "목 센터"
+   },
    "pillar": {
     "day": "일주",
     "hour": "시주",
@@ -1244,7 +1255,8 @@
    "tiaohou": "조후",
    "tongguan": "통관",
    "bingyao": "병약",
-   "zhuanwang": "전왕"
+   "zhuanwang": "전왕",
+   "geju": "격국"
   },
   "baziSpecial": {
    "taiYuan": "태원",
@@ -1318,6 +1330,7 @@
    "deShi": "득세",
    "notDe": "{what} 아님",
    "usefulValue": "희신 {favorable} · 기신 {unfavorable}",
+   "usefulValueFavorableOnly": "희신 {favorable} · 뚜렷한 기신 없음",
    "methodValue": "{method}법",
    "patternRevealed": "본기 투출",
    "patternNotRevealed": "본기 미투출",
@@ -1344,9 +1357,11 @@
    "interactionTransforms": "{element} 기운으로 변화",
    "readingDayMaster": "일간은 {stem}{element}({strength})입니다.",
    "readingPattern": "격국은 {pattern}이며, {method} 기준으로 희신은 {favorable}, 기신은 {unfavorable}입니다.",
+   "readingPatternFavorableOnly": "격국은 {pattern}에 속합니다. {method} 원칙으로 용신을 잡으면 반기는 오행은 {favorable} 쪽이며, 명식 안에 뚜렷이 피해야 할 오행은 보이지 않습니다.",
    "readingLuck": "현재 {dayun}({tenGod}) 대운을 지나고 있으며, 올해 세운은 {liunian}({tenGodYear})입니다.",
    "readingUsefulLow": "다만 이 사주는 용신·희신을 잡는 법마다 판단이 갈립니다. 위 설명은 ‘{method}’ 기준의 결론일 뿐이며, 숙련된 명리학자들도 이런 명식은 서로 다르게 해석하곤 합니다. ‘데이터’ 섹션의 ‘희용신’ 항목에서 각 기준별 결과를 직접 확인해 보세요.",
-   "strengthContested": "강약 경합 · 다소 {lean}"
+   "strengthContested": "강약 경합 · 다소 {lean}",
+   "readingContested": "다만 이 명식은 한 가지로만 읽히지 않습니다. 위 문장은 첫 번째 해석이고, 「{method}」 원칙으로 보면 희기가 정반대 쪽으로 갈립니다. 사주를 보는 사람들 사이에서도 이런 명식은 판단이 갈리는 일이 흔해서, 모든 해석을 ‘데이터’ 항목의 ‘희용’ 줄에 나란히 적어 두었습니다."
   },
   "sign": {
    "Aries": "양자리",
@@ -1798,7 +1813,8 @@
    "exaltationLordInKendra": "고양 별자리의 지배성이 상승궁 또는 달 기준 켄드라에 위치",
    "bothLordsInKendras": "쇠약 별자리와 고양 별자리의 지배성이 모두 켄드라에 위치",
    "aspectedByDispositor": "쇠약 별자리의 지배성으로부터 애스펙트를 받음",
-   "exaltedGrahaInKendra": "해당 쇠약 별자리에서 고양되는 행성이 켄드라에 위치"
+   "exaltedGrahaInKendra": "해당 쇠약 별자리에서 고양되는 행성이 켄드라에 위치",
+   "memberEnemySign": "요가를 이루는 행성 하나가 적대 행성의 별자리에 위치"
   },
   "functionalNature": {
    "yogaKaraka": "요가카라카",

@@ -178,6 +178,17 @@
     "sun": "太陽",
     "venus": "金星"
    },
+   "hdCenter": {
+    "ajna": "アジュナセンター",
+    "g": "Gセンター",
+    "head": "ヘッドセンター",
+    "heart": "ハート（エゴ）センター",
+    "root": "ルートセンター",
+    "sacral": "仙骨センター",
+    "solarPlexus": "太陽神経叢センター",
+    "spleen": "脾臓センター",
+    "throat": "喉センター"
+   },
    "pillar": {
     "day": "日柱",
     "hour": "時柱",
@@ -1244,7 +1255,8 @@
    "tiaohou": "調候",
    "tongguan": "通関",
    "bingyao": "病薬",
-   "zhuanwang": "専旺"
+   "zhuanwang": "専旺",
+   "geju": "格局"
   },
   "baziSpecial": {
    "taiYuan": "胎元",
@@ -1318,6 +1330,7 @@
    "deShi": "得勢",
    "notDe": "不{what}",
    "usefulValue": "喜：{favorable}・忌：{unfavorable}",
+   "usefulValueFavorableOnly": "喜神 {favorable} · 目立った忌神なし",
    "methodValue": "{method}法",
    "patternRevealed": "本気透干",
    "patternNotRevealed": "本気不透",
@@ -1344,9 +1357,11 @@
    "interactionTransforms": "{element}に化す",
    "readingDayMaster": "日主は{stem}（{element}）で、{strength}です。",
    "readingPattern": "格局は{pattern}にあたり、{method}による判定では喜神が{favorable}、忌神が{unfavorable}となります。",
+   "readingPatternFavorableOnly": "格局は{pattern}。{method}で用神を取ると喜神は{favorable}で、命式の中にはっきり避けるべき五行は見当たりません。",
    "readingLuck": "現在は{dayun}の大運（{tenGod}）にあり、今年の流年は{liunian}（{tenGodYear}）です。",
    "readingUsefulLow": "ただし、この命式の喜忌は判定法によって見解が分かれます。上記は「{method}」による結論であり、四柱推命の読み手によっても判断が異なる場合があります。「データ」タブの「喜用神」の行から、各判定法の結果をあわせてご確認ください。",
-   "strengthContested": "強弱拮抗・やや{lean}"
+   "strengthContested": "強弱拮抗・やや{lean}",
+   "readingContested": "ただ、この命式には読み方が一つではありません。上の一文は一つめの読み方で、「{method}」の考え方で見ると、喜忌は反対の側に出ます。四柱推命に通じた人のあいだでも、こうした命式は判断が分かれることがよくあります。それぞれの読み方は、「データ」欄の喜用神の行に並べて載せています。"
   },
   "sign": {
    "Aries": "牡羊座",
@@ -1798,7 +1813,8 @@
    "exaltationLordInKendra": "高揚星座の支配星がラグナまたは月からケンドラに在住",
    "bothLordsInKendras": "減衰星座と高揚星座の支配星がいずれもケンドラに在住",
    "aspectedByDispositor": "減衰星座の支配星からアスペクトを受ける",
-   "exaltedGrahaInKendra": "その減衰星座で高揚する惑星がケンドラに在住"
+   "exaltedGrahaInKendra": "その減衰星座で高揚する惑星がケンドラに在住",
+   "memberEnemySign": "このヨーガを構成する天体のひとつが敵対惑星の星座に在住"
   },
   "functionalNature": {
    "yogaKaraka": "ヨーガ・カーラカ",
