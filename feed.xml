@@ -6,8 +6,15 @@
     <description>Notes from Arctura Technologies Inc. on health data, on-device AI, privacy engineering, and building consumer software in Canada.</description>
     <language>en</language>
     <copyright>© 2026 Arctura Technologies Inc.</copyright>
-    <lastBuildDate>Wed, 11 Nov 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 -0500</lastBuildDate>
     <atom:link href="https://arcturatech.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Privacy Commissioner names AI inferences as a risk. Here is why a health log's AI should count what you logged, not infer what you did not.</title>
+      <link>https://arcturatech.com/insights/privacy-commissioner-ai-inferences-health-log-counts-what-you-wrote.html</link>
+      <guid isPermaLink="true">https://arcturatech.com/insights/privacy-commissioner-ai-inferences-health-log-counts-what-you-wrote.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
+      <description>The OPC's 25 November submission to a Commons committee names AI-generated inferences as a risk. What a health log's AI should not infer, and where Linnea says so.</description>
+    </item>
     <item>
       <title>Linnea 3.0 is on the App Store. Here is who is asked before anything about your family leaves your account.</title>
       <link>https://arcturatech.com/insights/linnea-3-0-family-sharing-who-is-asked-first.html</link>
