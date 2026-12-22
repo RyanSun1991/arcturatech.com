@@ -17,7 +17,7 @@
    },
    "eyebrow": "INVITATION",
    "header": "{inviter} invited you to explore your relationship map together",
-   "relationLine": "On {inviter}'s map, you're their {relation}.",
+   "relationLine": "{inviter} has added you as their {relation}.",
    "intro": "It takes about a minute, and you don't need an account. You choose how much to share, and you can take it back at any time.",
    "levelTitle": "Choose what to share",
    "levelEyebrow": "SHARING",
@@ -28,7 +28,7 @@
    "privacy": "Your birth details are encrypted, and they only ever see what you choose to share.",
    "done": {
     "title": "All done. You can use this same link to stop sharing at any time.",
-    "app": "You can also download the app to explore your own chart."
+    "app": "You can also download Armilla to see your own charts and readings."
    },
    "revoke": {
     "action": "Stop sharing",
@@ -50,7 +50,7 @@
    "completed": "This invitation has already been completed.",
    "error": "We couldn’t open this invitation right now. Please try again in a moment.",
    "rateLimited": "That’s a few too many tries at once — please wait a moment and try again.",
-   "keepCopy": "Keep a copy for me too: sign up within 30 days to see your own chart straight away, or it will be deleted automatically.",
+   "keepCopy": "Keep a copy for me too: sign up within 30 days and your own charts will be ready for you; otherwise it’s deleted automatically.",
    "seeResult": "See your relationship map"
   },
   "clip": {
@@ -170,7 +170,8 @@
    "yearOnly": "Year only",
    "unknown": "Don’t know",
    "timeSensitive": "Depends on birth time",
-   "degradedNote": "Anything that depends on the hour of birth is shown with a dashed line. Add your birth time and the chart will recalculate automatically."
+   "degradedNote": "Anything that depends on the hour of birth is shown with a dashed line. Add your birth time and the chart will recalculate automatically.",
+   "approx": "Roughly"
   },
   "relationTypes": {
    "partner": "Partner",

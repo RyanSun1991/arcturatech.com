@@ -3,7 +3,8 @@
  * Every badge link is marked data-store="app-store" | "play"; its href comes from config.js, and a store whose listing
  * is not public yet (SITE.*.public = false) hides its badge and shows the matching [data-store-soon] note instead.
  * A campaign token (?ct=…, lower-case letters, digits and _, ≤ 30) replaces the default `site_armilla`: App Store links
- * get ct=<token> (with the provider token), Google Play links utm_source=<token>. No request is made, nothing stored.
+ * get ct=<token> (with the provider token), Google Play links referrer=utm_source=<token>… (URL-encoded, config.js
+ * playUrl). No request is made, nothing stored.
  */
 import { appStoreUrl, playUrl, SITE } from './config.js';
 

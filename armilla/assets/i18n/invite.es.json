@@ -17,7 +17,7 @@
    },
    "eyebrow": "INVITACIÓN",
    "header": "{inviter} te invitó a explorar juntos el mapa de su relación",
-   "relationLine": "En el mapa de {inviter}, figuras como «{relation}».",
+   "relationLine": "{inviter} te ha añadido en Armilla como «{relation}».",
    "intro": "Te llevará alrededor de un minuto y no necesitas crear una cuenta. Tú decides qué compartir y puedes dejar de hacerlo en cualquier momento.",
    "levelTitle": "Elige qué compartir",
    "levelEyebrow": "COMPARTIR",
@@ -28,7 +28,7 @@
    "privacy": "Tus datos de nacimiento se guardan cifrados y la otra persona solo verá lo que elijas compartir.",
    "done": {
     "title": "Todo listo. Puedes usar este mismo enlace para dejar de compartir en cualquier momento.",
-    "app": "También puedes descargar la app de Armilla para explorar tu propia carta."
+    "app": "También puedes descargar Armilla para ver tus propias cartas y lecturas."
    },
    "revoke": {
     "action": "Dejar de compartir",
@@ -50,7 +50,7 @@
    "completed": "Esta invitación ya se completó.",
    "error": "No pudimos abrir esta invitación en este momento. Inténtalo de nuevo en unos instantes.",
    "rateLimited": "Demasiados intentos seguidos. Espera un momento e inténtalo de nuevo.",
-   "keepCopy": "Guarda también una copia para mí: regístrate en los próximos 30 días para ver tu propia carta al instante, o se eliminará automáticamente.",
+   "keepCopy": "Guardar también una copia para mí: si te registras en los próximos 30 días, tus cartas ya estarán listas; si no, se borrará automáticamente.",
    "seeResult": "Ver el mapa de su relación"
   },
   "clip": {
@@ -170,7 +170,8 @@
    "yearOnly": "Solo año",
    "unknown": "No la sé",
    "timeSensitive": "Depende de la hora de nacimiento",
-   "degradedNote": "Lo que depende de la hora de nacimiento aparece con línea discontinua. Si añades tu hora de nacimiento, la carta se recalculará automáticamente."
+   "degradedNote": "Lo que depende de la hora de nacimiento aparece con línea discontinua. Si añades tu hora de nacimiento, la carta se recalculará automáticamente.",
+   "approx": "Aproximada"
   },
   "relationTypes": {
    "partner": "Pareja",

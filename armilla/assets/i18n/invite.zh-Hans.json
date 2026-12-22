@@ -17,7 +17,7 @@
    },
    "eyebrow": "邀请",
    "header": "{inviter} 邀请你一起看看你们的关系星图",
-   "relationLine": "在 {inviter} 的星图里，你是「{relation}」。",
+   "relationLine": "{inviter} 在璇玑里把你记作「{relation}」。",
    "intro": "只需一分钟，不用注册账号。你想分享多少由你决定，之后随时可以撤回。",
    "levelTitle": "你想分享多少",
    "levelEyebrow": "",
@@ -28,7 +28,7 @@
    "privacy": "你的出生信息会加密保存，对方只能看到你允许分享的部分。",
    "done": {
     "title": "已填好。你随时可以用这个链接撤回分享。",
-    "app": "你也可以下载璇玑 App，看看属于自己的星图。"
+    "app": "你也可以下载璇玑 App，看看属于自己的命盘与解读。"
    },
    "revoke": {
     "action": "撤回分享",
@@ -50,7 +50,7 @@
    "completed": "这份邀请已经填写过了。",
    "error": "这份邀请暂时打不开，请稍后再试。",
    "rateLimited": "试得有些太快了，请稍等片刻再来。",
-   "keepCopy": "也为我暂存这份资料：30 天内注册就能直接看到自己的星图，逾期未注册会自动删除。",
+   "keepCopy": "也为我暂存这份资料：30 天内注册就能直接看到自己的命盘，逾期未注册会自动删除。",
    "seeResult": "看看你们的关系星图"
   },
   "clip": {
@@ -170,7 +170,8 @@
    "yearOnly": "只知年份",
    "unknown": "不知道",
    "timeSensitive": "受出生时间影响",
-   "degradedNote": "受出生时辰影响的部分已用虚线标出；补上出生时间后，盘面会自动重新推算。"
+   "degradedNote": "受出生时辰影响的部分已用虚线标出；补上出生时间后，盘面会自动重新推算。",
+   "approx": "大概知道"
   },
   "relationTypes": {
    "partner": "伴侣",

@@ -17,7 +17,7 @@
    },
    "eyebrow": "LỜI MỜI",
    "header": "{inviter} mời bạn cùng khám phá lá số mối quan hệ của hai bạn",
-   "relationLine": "Trên lá số của {inviter}, bạn là “{relation}”.",
+   "relationLine": "{inviter} đã ghi bạn là “{relation}” trong Armilla.",
    "intro": "Chỉ mất khoảng một phút và không cần tạo tài khoản. Bạn tự chọn mức độ chia sẻ và có thể thu hồi bất cứ lúc nào.",
    "levelTitle": "Chọn mức độ chia sẻ",
    "levelEyebrow": "CHIA SẺ",
@@ -28,7 +28,7 @@
    "privacy": "Thông tin sinh của bạn được mã hóa, và họ chỉ thấy đúng phần bạn cho phép chia sẻ.",
    "done": {
     "title": "Đã xong. Bạn có thể dùng chính liên kết này để dừng chia sẻ bất cứ lúc nào.",
-    "app": "Bạn cũng có thể tải ứng dụng Armilla để tự khám phá lá số của riêng mình."
+    "app": "Bạn cũng có thể tải ứng dụng Armilla để xem lá số và các bài luận giải của riêng mình."
    },
    "revoke": {
     "action": "Dừng chia sẻ",
@@ -50,7 +50,7 @@
    "completed": "Lời mời này đã được hoàn tất.",
    "error": "Hiện chưa mở được lời mời này. Vui lòng thử lại sau giây lát.",
    "rateLimited": "Bạn thử hơi nhanh quá — vui lòng đợi một chút rồi thử lại.",
-   "keepCopy": "Lưu tạm một bản cho tôi: đăng ký trong vòng 30 ngày để xem ngay lá số của riêng mình, quá hạn sẽ tự động xóa.",
+   "keepCopy": "Lưu tạm thông tin này cho tôi: đăng ký trong vòng 30 ngày là xem được ngay lá số của mình; quá hạn chưa đăng ký, thông tin sẽ tự động bị xoá.",
    "seeResult": "Xem lá số mối quan hệ của hai bạn"
   },
   "clip": {
@@ -170,7 +170,8 @@
    "yearOnly": "Chỉ có năm sinh",
    "unknown": "Không rõ",
    "timeSensitive": "Phụ thuộc vào giờ sinh",
-   "degradedNote": "Những phần phụ thuộc vào giờ sinh được đánh dấu bằng nét đứt. Khi bạn bổ sung giờ sinh, lá số sẽ tự động tính lại."
+   "degradedNote": "Những phần phụ thuộc vào giờ sinh được đánh dấu bằng nét đứt. Khi bạn bổ sung giờ sinh, lá số sẽ tự động tính lại.",
+   "approx": "Đại khái"
   },
   "relationTypes": {
    "partner": "Nửa kia",

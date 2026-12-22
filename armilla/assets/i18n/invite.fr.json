@@ -17,7 +17,7 @@
    },
    "eyebrow": "INVITATION",
    "header": "{inviter} vous invite à explorer votre carte relationnelle ensemble",
-   "relationLine": "Sur la carte de {inviter}, votre lien est « {relation} ».",
+   "relationLine": "{inviter} a ajouté votre profil dans Armilla, en tant que « {relation} ».",
    "intro": "Cela prend environ une minute, sans créer de compte. Vous choisissez ce que vous partagez et pouvez tout retirer à tout moment.",
    "levelTitle": "Choisissez ce que vous partagez",
    "levelEyebrow": "PARTAGE",
@@ -28,7 +28,7 @@
    "privacy": "Vos informations de naissance sont chiffrées : seul ce que vous choisissez de partager est visible.",
    "done": {
     "title": "C’est enregistré. Vous pouvez utiliser ce même lien pour arrêter le partage à tout moment.",
-    "app": "Vous pouvez aussi télécharger l’application Armilla pour découvrir votre propre carte."
+    "app": "Vous pouvez aussi télécharger l’app Armilla pour découvrir vos propres thèmes et lectures."
    },
    "revoke": {
     "action": "Arrêter le partage",
@@ -50,7 +50,7 @@
    "completed": "Cette invitation a déjà été complétée.",
    "error": "Impossible d’ouvrir cette invitation pour le moment. Veuillez réessayer dans un instant.",
    "rateLimited": "Trop de tentatives en peu de temps — veuillez patienter un instant avant de réessayer.",
-   "keepCopy": "Garder aussi une copie pour moi : créez un compte sous 30 jours pour voir votre propre carte tout de suite, sinon elle sera supprimée automatiquement.",
+   "keepCopy": "Garder aussi une copie pour moi : inscrivez-vous dans les 30 jours et vos thèmes vous attendront ; sinon, elle sera supprimée automatiquement.",
    "seeResult": "Voir votre carte relationnelle"
   },
   "clip": {
@@ -170,7 +170,8 @@
    "yearOnly": "Année seule",
    "unknown": "Je ne sais pas",
    "timeSensitive": "Dépend de l’heure de naissance",
-   "degradedNote": "Tout ce qui dépend de l’heure de naissance est indiqué en pointillés. Ajoutez votre heure de naissance pour recalculer automatiquement le thème."
+   "degradedNote": "Tout ce qui dépend de l’heure de naissance est indiqué en pointillés. Ajoutez votre heure de naissance pour recalculer automatiquement le thème.",
+   "approx": "À peu près"
   },
   "relationTypes": {
    "partner": "Partenaire",

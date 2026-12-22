@@ -45,6 +45,12 @@ export function appStoreUrl(campaign = SITE.appStore.campaign) {
   return `https://apps.apple.com/app/apple-store/id${s.id}?pt=${s.providerToken}&ct=${encodeURIComponent(campaign)}&mt=8`;
 }
 
+/**
+ * WP-554: the campaign rides in Play's `referrer` parameter (URL-encoded utm_* pairs). The Install Referrer API that the
+ * app reads at first launch (PlayGrowth.kt → install-source) and the Play Console's UTM acquisition report both see only
+ * that parameter; a bare `utm_source` on the details URL reaches neither, so these installs counted as organic.
+ */
 export function playUrl(campaign = SITE.play.campaign) {
-  return `https://play.google.com/store/apps/details?id=${SITE.play.package}&utm_source=${encodeURIComponent(campaign)}`;
+  const referrer = `utm_source=${campaign}&utm_medium=web&utm_campaign=${campaign}`;
+  return `https://play.google.com/store/apps/details?id=${SITE.play.package}&referrer=${encodeURIComponent(referrer)}`;
 }
