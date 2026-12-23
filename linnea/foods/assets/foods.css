@@ -94,6 +94,8 @@ tr:last-child > * { border-bottom: 0; }
   font-weight: 600; text-align: center; text-decoration: none;
 }
 .btn.plain { background: transparent; color: var(--link); border: 1px solid var(--separator); }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.stores .btn { flex: 1 1 15em; margin-top: 0; }
 .credit { margin: 0 0 16px; }
 .credit:last-child { margin-bottom: 0; }
 .credit p { margin: 4px 0; font-size: 15px; overflow-wrap: anywhere; }
