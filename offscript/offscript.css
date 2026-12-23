@@ -1,0 +1,57 @@
+/* Offscript product pages — /offscript/ and /offscript/import.html (en · zh-Hans).
+   Built on /assets/styles.css and /linnea/linnea.css; this file only sets Offscript's own accent
+   and the parts those two don't have. No web fonts here: the system font is used. */
+
+.osc { --aurora: #A9A6FF; --lnn-accent-hover: #C9C7FF; --lnn-btn-ink: #14122E; --lnn-btn-hover: #C9C7FF; }
+.osc .lnn-hero {
+  background: radial-gradient(1000px 520px at 82% -12%, rgba(125, 122, 255, 0.18) 0%, rgba(125, 122, 255, 0) 60%), var(--bg-1);
+}
+@media (prefers-color-scheme: light) {
+  .osc { --aurora: #4B47B8; --lnn-accent-hover: #36338C; --lnn-btn-ink: #FFFFFF; --lnn-btn-hover: #36338C; }
+}
+
+/* screenshots carry their own status bar; a little more radius than the shared style */
+.osc .lnn-shot img { border-radius: 32px; }
+.osc .lnn-hero-art { max-width: 380px; }
+.osc .lnn-hero-art img { border-radius: 36px; }
+.osc .lnn-facts li, .osc .lnn-checks li { overflow-wrap: anywhere; }
+
+.osc .lnn-press-hero .crumb { text-transform: none; letter-spacing: 0.02em; font-size: 14px; }
+
+.osc-steps { list-style: none; counter-reset: step; margin-top: 32px; display: grid; gap: 26px; max-width: 34em; }
+.osc-steps li { position: relative; padding-left: 48px; counter-increment: step; }
+.osc-steps li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0;
+  display: grid; place-items: center;
+  width: 30px; height: 30px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  font-size: 14px; font-weight: 600; color: var(--aurora);
+}
+.osc-steps strong { display: block; font-size: 16.5px; line-height: 1.5; color: var(--cloud); }
+.osc-steps span { display: block; margin-top: 6px; font-size: 15.5px; line-height: 1.7; color: var(--silver); }
+
+.osc-note { margin-top: 18px; max-width: 40em; font-size: 15.5px; line-height: 1.7; color: var(--silver); }
+.osc-apps { margin-top: 40px; display: grid; gap: 16px; }
+.osc-app {
+  display: grid;
+  grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);
+  gap: 8px 32px;
+  padding: 26px 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-2);
+  scroll-margin-top: calc(var(--nav-h) + 20px);
+}
+.osc-app h3 { font-size: 18px; font-weight: 700; line-height: 1.4; color: var(--cloud); }
+.osc-app dl { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 10px 20px; }
+.osc-app dt { font-size: 14px; line-height: 1.65; font-weight: 600; color: var(--lnn-quiet); }
+.osc-app dd { font-size: 15px; line-height: 1.65; color: var(--cloud); }
+
+@media (max-width: 760px) {
+  .osc-app { grid-template-columns: 1fr; padding: 22px 20px; gap: 16px; }
+  .osc-app dl { grid-template-columns: 1fr; gap: 2px; }
+  .osc-app dd { margin-bottom: 12px; }
+  .osc-app dd:last-child { margin-bottom: 0; }
+}
