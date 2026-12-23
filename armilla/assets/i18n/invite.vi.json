@@ -25,7 +25,7 @@
    "birthEyebrow": "THÔNG TIN SINH",
    "consent": "Tôi đồng ý để Armilla sử dụng thông tin sinh của tôi nhằm lập lá số và phần luận giải chung với {inviter}, chỉ chia sẻ theo lựa chọn ở trên.",
    "submit": "Hoàn tất",
-   "privacy": "Thông tin sinh của bạn được mã hóa, và họ chỉ thấy đúng phần bạn cho phép chia sẻ.",
+   "privacy": "Thông tin sinh bạn nhập được lưu trữ mã hóa, còn lá số tính từ đó thì không có lớp mã hóa này. Họ chỉ thấy đúng phần bạn cho phép chia sẻ.",
    "done": {
     "title": "Đã xong. Bạn có thể dùng chính liên kết này để dừng chia sẻ bất cứ lúc nào.",
     "app": "Bạn cũng có thể tải ứng dụng Armilla để xem lá số và các bài luận giải của riêng mình."

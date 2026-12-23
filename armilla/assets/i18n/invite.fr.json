@@ -25,7 +25,7 @@
    "birthEyebrow": "NAISSANCE",
    "consent": "J’accepte qu’Armilla utilise mes informations de naissance pour calculer mes cartes et notre lecture à deux pour {inviter}, uniquement selon le niveau de partage choisi ci-dessus.",
    "submit": "Terminer",
-   "privacy": "Vos informations de naissance sont chiffrées : seul ce que vous choisissez de partager est visible.",
+   "privacy": "Les informations de naissance que vous saisissez sont stockées chiffrées, mais les thèmes calculés à partir d’elles ne bénéficient pas de ce chiffrement. Seul ce que vous choisissez de partager est visible.",
    "done": {
     "title": "C’est enregistré. Vous pouvez utiliser ce même lien pour arrêter le partage à tout moment.",
     "app": "Vous pouvez aussi télécharger l’app Armilla pour découvrir vos propres thèmes et lectures."

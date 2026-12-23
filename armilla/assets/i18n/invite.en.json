@@ -25,7 +25,7 @@
    "birthEyebrow": "BIRTH DETAILS",
    "consent": "I agree that Armilla may use my birth details to calculate charts and our pair reading for {inviter}, shared only as chosen above.",
    "submit": "Done",
-   "privacy": "Your birth details are encrypted, and they only ever see what you choose to share.",
+   "privacy": "The birth details you enter are stored encrypted; the charts calculated from them do not have this encryption. They only ever see what you choose to share.",
    "done": {
     "title": "All done. You can use this same link to stop sharing at any time.",
     "app": "You can also download Armilla to see your own charts and readings."

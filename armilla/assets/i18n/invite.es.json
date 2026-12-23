@@ -25,7 +25,7 @@
    "birthEyebrow": "DATOS DE NACIMIENTO",
    "consent": "Acepto que Armilla use mis datos de nacimiento para calcular mis cartas y nuestra lectura conjunta para {inviter}, compartiéndolos únicamente según lo elegido arriba.",
    "submit": "Listo",
-   "privacy": "Tus datos de nacimiento se guardan cifrados y la otra persona solo verá lo que elijas compartir.",
+   "privacy": "Los datos de nacimiento que introduces se guardan cifrados, pero las cartas calculadas a partir de ellos no llevan este cifrado. La otra persona solo verá lo que elijas compartir.",
    "done": {
     "title": "Todo listo. Puedes usar este mismo enlace para dejar de compartir en cualquier momento.",
     "app": "También puedes descargar Armilla para ver tus propias cartas y lecturas."
