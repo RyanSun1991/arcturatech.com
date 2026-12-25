@@ -24,6 +24,14 @@ export function inviteTokenFrom(hash, pathname = '') {
   return m ? m[1] : null;
 }
 
+/**
+ * WP-693: the same invitation on the web app, in the language this page would have been in. The token stays behind the `#`: a
+ * browser sends that part to no server and in no Referer. Null: nothing to pass on, or nowhere to.
+ */
+export function webInviteUrl(web, token, lang) {
+  return web && TOKEN_RE.test(String(token ?? '')) ? `${web}/${String(lang).toLowerCase()}/invite#${token}` : null;
+}
+
 /** `#<token>` / `#r=<token>` from the result link (as resultTokenFromHash in apps/web). */
 export function resultTokenFromHash(hash) {
   const t = String(hash ?? '').replace(/^#/, '').replace(/^r=/, '');

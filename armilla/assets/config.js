@@ -17,6 +17,8 @@ export const SITE = Object.freeze({
   anonKey: 'sb_publishable_N_9kxvdotNXTQDrt2SMymQ_AoMaNE-b',
   region: 'ap-southeast-1',
   base: '/armilla',
+  // WP-693: where an invitation is answered in a browser. Empty: on this site's own form, as before
+  web: 'https://armilla.arcturatech.com',
   scheme: 'armilla',
   appStore: Object.freeze({ public: true, id: '6832763947', providerToken: '128850178', campaign: 'site_armilla' }),
   play: Object.freeze({ public: true, package: 'com.arcturatech.armilla', campaign: 'site_armilla' }),
