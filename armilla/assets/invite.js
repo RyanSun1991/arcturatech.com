@@ -5,7 +5,7 @@
  *   "stop sharing" (same link). Same API, fields, consent wording (the apps' own strings) and share levels.
  * The token is the credential: read from the fragment, kept in memory only, removed from the address bar at once. */
 import { completePublicInvite, getPublicInvite, revokePublicInvite } from './api.js';
-import { SITE } from './config.js';
+import { apiConfig, SITE } from './config.js';
 import {
   ApiError,
   BRANCHES,
@@ -22,6 +22,7 @@ import {
   reasonOf,
   SHICHEN_SPAN,
   TIME_MODES,
+  webInviteUrl,
 } from './invite-core.js';
 import { mountPlaceField } from './place.js';
 import { currentLang, h, inAppHint, loadT, onLangChange, openAppLink, siteFooter, storeBadges, withSearch } from './page.js';
@@ -33,6 +34,10 @@ const results = makeResultStore(window.localStorage);
 // §13.1: read the token, then never keep it in the address bar or the history
 const token = inviteTokenFrom(window.location.hash, window.location.pathname);
 window.history.replaceState(null, '', withSearch(`${SITE.base}/invite/`));
+
+// WP-693: a phone with the app never comes here (the link opens the app); a browser goes on to the web app, whose pages answer the
+// invitation. Whoever has answered it here before stays: the way to the result is kept in this site's storage alone
+const onward = results.saved() || apiConfig().test ? null : webInviteUrl(SITE.web, token, currentLang());
 
 const state = {
   view: token ? { kind: 'loading' } : { kind: 'gone', reason: 'noToken' },
@@ -409,6 +414,7 @@ function formView(meta) {
   return [header, inAppHint(t), appBox, levels, birth, consents].filter(Boolean);
 }
 
-start().catch(() => {
+if (onward) window.location.replace(onward);
+else start().catch(() => {
   main.replaceChildren(h('p', { class: 'muted', text: 'Armilla · 璇玑 — please reload the page.' }));
 });
