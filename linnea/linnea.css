@@ -131,8 +131,8 @@
 .lnn :lang(zh) h1, .lnn :lang(zh) h2, .lnn-slogan:lang(zh), .lnn-faq summary:lang(zh) { word-break: keep-all; overflow-wrap: anywhere; }
 .lnn-lede { margin-top: 22px; max-width: 34em; font-size: 17px; line-height: 1.7; color: var(--silver); }
 /* 3.0: one line under the lede that points at the new sections */
-.lnn-new { margin-top: 14px; max-width: 34em; font-size: 15px; line-height: 1.65; color: var(--silver); }
-.lnn-new a { font-weight: 600; color: var(--cloud); }
+.lnn-new { margin-top: 14px; max-width: 34em; font-size: 15px; line-height: 1.65; color: var(--silver); text-wrap: pretty; }
+.lnn-new a, .lnn-new strong { font-weight: 600; color: var(--cloud); }
 
 .lnn-get { margin-top: 36px; display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
 /* Store badges: Apple's and Google's artwork, unaltered; clear space = 1/4 of the height on every side.
