@@ -454,6 +454,10 @@ h2 {
   background: #070D18;
   margin: 0 auto 8px;
 }
+/* The same phone with a real screen in it (home page): the picture fills it, the pill lies over its status bar. */
+.phone.shot .screen { position: relative; display: block; min-height: 0; padding: 0; overflow: hidden; }
+.phone.shot img { display: block; width: 100%; height: auto; }
+.phone.shot .pill { position: absolute; top: 2.2%; left: 50%; width: 27%; height: 4%; margin: 0; transform: translateX(-50%); }
 .scr-row { display: flex; align-items: center; justify-content: space-between; }
 .scr-title { font-size: 13px; font-weight: 600; color: var(--cloud); }
 .scr-dot { width: 26px; height: 26px; border-radius: 50%; background: var(--bg-2); border: 1px solid var(--line-strong); display: grid; place-items: center; }
@@ -720,6 +724,7 @@ h2 {
 
 @media (max-width: 760px) {
   .wrap { padding: 0 22px; }
+  .phone.shot { width: min(300px, 100%); }
   .section { padding: 88px 0; }
   .nav-links {
     position: fixed;
