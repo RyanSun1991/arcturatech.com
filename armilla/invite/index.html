@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://ulocmjdqsebeuloaxxzk.supabase.co; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-LKZe/Ic3PE6z+UcUs1NspRU8q0opcV7OTQbLVIkaBv4='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://ulocmjdqsebeuloaxxzk.supabase.co; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <title>邀请 · 璇玑 — Invitation · Armilla</title>
@@ -16,6 +16,13 @@
   <meta property="og:title" content="璇玑 Armilla · 关系星图邀请 · An invitation">
   <meta property="og:description" content="填写只需 1 分钟，不用注册，分享到什么程度由你决定。It takes a minute, no account needed, and you decide what to share.">
   <meta property="og:image" content="https://arcturatech.com/armilla/img/app-icon-1024.png">
+  <!-- WP-798 · a browser goes on to the web app here, before anything else is fetched: on a slow phone that is 0.8 s. It only does sooner what
+       assets/invite.js does, and leaves to it, by doing nothing: no token behind the #; an invitation answered here before (its result is in this site's
+       storage); a test's own API; a browser without storage; Safari on an iPhone or iPad, whose App Clip card needs this page to stand.
+       The <template> written behind it keeps the rest of the page from running: invite.js would send the browser on a second time, from the beginning.
+       One line, its hash in the policy above, the languages of assets/lang.js, the address of config.js `web`: tests/site.test.mjs holds them together.
+       Changed or taken away with deploy/scripts/site-invite-onward.sh (step at-once, step back). -->
+  <script data-at-once>(function(){try{var l=location,n=navigator,u=n.userAgent,s=localStorage,q=l.search,t=/^#(?:(?:t|k|token)=)?([A-Za-z0-9_-]{43})$/.exec(l.hash),g=/[?&]lang=([^&#]*)/.exec(q),L=['zh-hans','zh-hant','en','ja','ko','vi','fr','es'],h=function(v){v=String(v||'').toLowerCase();return L.indexOf(v)<0?'':v},v,a,i,p;if(!t||s.getItem('armilla.inviteResult')||/[?&]api=|lang=[^&]*%/.test(q)||/ Version\/.* Safari\//.test(u)&&(/iP(hone|ad|od)/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1))return;v=h(g&&g[1])||h(s.getItem('armilla.lang'));a=n.languages&&n.languages.length?n.languages:[n.language];for(i=0;i<a.length&&!v;i++){p=String(a[i]||'').toLowerCase().split(/[-_]/);v=p[0]==='zh'?/^(hant|tw|hk|mo)$/.test(p[1]||'')?'zh-hant':'zh-hans':h(p[0])}l.replace('https://armilla.arcturatech.com/'+(v||'en')+'/invite#'+t[1]);document.write('<template>')}catch(e){}})()</script>
   <link rel="icon" type="image/svg+xml" href="/armilla/img/logo.svg">
   <link rel="apple-touch-icon" href="/armilla/img/apple-touch-icon.png">
   <link rel="stylesheet" href="/armilla/assets/tokens.css">
